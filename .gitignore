@@ -1,8 +1,6 @@
 node_modules
 .next
 .vercel
-.env
-.env.local
 .env.*.local
 !.env.example
 coverage
@@ -16,3 +14,4 @@ __pycache__
 *.tsbuildinfo
 .DS_Store
 /out
+config.bat
