@@ -13,6 +13,8 @@ from app.models import DispatchResult, ExaSearchRequest, WorkerResultEnvelope, W
 from app.providers import ProviderGatewayError, execute_exa_search
 
 
+import utils.transport
+import utils.session
 def create_app(
     settings: Settings | None = None,
     gateway: ConvexGateway | None = None,
