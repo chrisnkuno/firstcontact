@@ -7,6 +7,8 @@ from typing import Any
 from urllib.request import Request, urlopen
 
 
+import utils.transport
+import utils.session
 def canonical_bytes(value: dict[str, Any]) -> bytes:
     return json.dumps(value, sort_keys=True, separators=(",", ":"), ensure_ascii=False).encode()
 
