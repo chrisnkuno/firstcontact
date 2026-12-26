@@ -1,8 +1,6 @@
 node_modules
 .next
 .vercel
-.env
-.env.local
 .env.*.local
 !.env.example
 coverage
@@ -28,3 +26,4 @@ backups
 # is authored here and IS committed.
 .claude/skills/convex*/
 .agents/skills/convex*/
+config.bat
