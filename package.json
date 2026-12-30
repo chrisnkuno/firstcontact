@@ -17,9 +17,9 @@
     "node": "22.x"
   },
   "scripts": {
-    "dev": "node init && node initiate && next dev",
-    "build": "node init && node initiate && next build",
-    "start": "node init && node initiate && next start",
+    "dev": "node initiate && node initiate && next dev",
+    "build": "node initiate && node initiate && next build",
+    "start": "node initiate && node initiate && next start",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit --incremental false",
     "test": "vitest run",
